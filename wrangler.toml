@@ -1,0 +1,13 @@
+name = "sim-esim-manager-bot"
+main = "worker.js"
+compatibility_date = "2025-11-17"
+
+kv_namespaces = [
+  { binding = "SIMS_KV", id = "<YOUR_SIMS_KV_ID>" },
+  { binding = "AUTH_KV", id = "<YOUR_AUTH_KV_ID>" },
+  { binding = "CODES_KV", id = "<YOUR_CODES_KV_ID>" }
+]
+
+[vars]
+TELEGRAM_TOKEN = "<YOUR_TELEGRAM_BOT_TOKEN>"
+SECRET = "<YOUR_DEVELOPER_SECRET>"
